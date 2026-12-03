@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BooksNaija — WhatsApp Bookkeeping & Tax for Nigerian SMEs</title>
+    <meta name="description" content="BooksNaija is a WhatsApp-first financial operating system for Nigerian small businesses. Record sales, manage inventory, and ensure NRS e-invoicing compliance.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@400;500;600;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --forest: #14342A;
+            --gold: #E9B44C;
+            --mist: #F4F7F5;
+            --ink: #0B1F19;
+            --paper: #FFFFFF;
+            --neutral: #6B7C76;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--mist);
+            color: var(--ink);
+            line-height: 1.6;
+        }
+
+        .mono { font-family: 'JetBrains Mono', 'Noto Sans', monospace; }
+
+        /* Navbar */
+        header {
+            background-color: var(--forest);
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--paper);
+            text-decoration: none;
+        }
+        .logo span { color: var(--gold); }
+
+        nav a {
+            color: var(--paper);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+        nav a:hover { color: var(--gold); }
+
+        /* Hero */
+        .hero {
+            background-color: var(--forest);
+            color: var(--paper);
+            padding: 6rem 5% 8rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        .hero h1 span { color: var(--gold); }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .cta-btn {
+            background-color: var(--gold);
+            color: var(--ink);
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+        .cta-btn:hover { transform: translateY(-2px); }
+
+        /* Features */
+        .features {
+            padding: 5rem 5%;
+            max-width: 1200px;
+            margin: -4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--paper);
+            padding: 2.5rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(20, 52, 42, 0.05);
+            border: 1px solid rgba(20, 52, 42, 0.08);
+        }
+
+        .card h3 {
+            color: var(--forest);
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            color: var(--neutral);
+            font-size: 0.95rem;
+        }
+
+        /* About / Legal */
+        .about {
+            background: var(--paper);
+            padding: 4rem 5%;
+            text-align: center;
+            border-top: 1px solid rgba(20, 52, 42, 0.08);
+        }
+
+        .about h2 {
+            color: var(--forest);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto 1rem;
+            color: var(--neutral);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--forest);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 3rem 5%;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover { text-decoration: underline; }
+
+        .legal-info {
+            margin-top: 1rem;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Books<span>Naija</span></a>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Your shop's books, <span>kept for you.</span></h1>
+        <p>BooksNaija is a WhatsApp-first financial operating system for Nigerian small businesses. Record sales, manage inventory, and ensure NRS e-invoicing compliance without opening a spreadsheet.</p>
+        <a href="https://wa.me/2348000000000" class="cta-btn">Chat with us on WhatsApp</a>
+    </section>
+
+    <section class="features" id="features">
+        <div class="card">
+            <h3>WhatsApp Bookkeeping</h3>
+            <p>Send a message like "Sold 2 bags of rice for ₦180,000." Our AI extracts the details and keeps a balanced, double-entry ledger automatically.</p>
+        </div>
+        <div class="card">
+            <h3>NRS E-Invoicing</h3>
+            <p>Generate compliant invoices and transmit them directly to the Nigeria Revenue Service (NRS) via our Interswitch integration.</p>
+        </div>
+        <div class="card">
+            <h3>Human Accountant Review</h3>
+            <p>AI makes mistakes. We put a qualified human accountant in the loop to review your tax filings and financial reports before they are finalized.</p>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Built for Nigerian Retailers</h2>
+        <p>BooksNaija is a product of <strong>Oriya Fields</strong> (CAC RC 8912660). We are dedicated to providing financial clarity, tax compliance, and capital access to the 40 million MSMEs operating across Nigeria.</p>
+        <p>Whether you sell on Instagram, TikTok, WhatsApp, or in a physical shop, our platform connects your daily transactions to a professional financial operating system.</p>
+    </section>
+
+    <footer id="contact">
+        <p>Contact us: <a href="mailto:support@booksnaija.com">support@booksnaija.com</a></p>
+        <p style="margin-top: 1rem;">
+            <a href="/privacy-policy">Privacy Policy</a> | 
+            <a href="/terms-of-service">Terms of Service</a>
+        </p>
+        <div class="legal-info">
+            <p>BooksNaija is a product of Oriya Fields.</p>
+            <p>32 Akinpelumi Street, Lagos, Lagos State, Nigeria.</p>
+            <p>&copy; 2026 Oriya Fields. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
